@@ -1,0 +1,44 @@
+body {
+    background: radial-gradient(circle, #111, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Courier New', monospace;
+}
+
+.watch {
+    width: 280px;
+    height: 280px;
+    background: #1c1c1c;
+    border-radius: 50%;
+    box-shadow: 0 0 25px #00ffcc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    color: #00ffcc;
+    font-size: 32px;
+    margin-bottom: 20px;
+    background: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #00ffcc;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background: white;
+}
